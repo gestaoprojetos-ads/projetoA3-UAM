@@ -14,23 +14,23 @@ O objetivo é aplicar conceitos de **Gestão de Projetos**, simulando o controle
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## Estrutura do Projeto
 ```
-📦 sistema-gerenciamento
- ┣ 📂 src/main/java/com/anhembimorumbiprojetos
+ sistema-gerenciamento
+ ┣  src/main/java/com/anhembimorumbiprojetos
  ┃ ┣ MainApp.java        # Classe principal (ponto de entrada)
  ┃ ┣ controllers/        # Controladores JavaFX
  ┃ ┣ models/             # Classes de modelo (Projeto, Usuário, Tarefa, etc.)
  ┃ ┣ dao/                # Acesso a dados (DAO)
  ┃ ┗ utils/              # Utilitários gerais
- ┣ 📂 src/main/resources # Arquivos .fxml e configurações
+ ┣  src/main/resources # Arquivos .fxml e configurações
  ┣ pom.xml               # Configuração do Maven
  ┗ README.md             # Documentação do projeto
 ```
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 - **Java 17**
 - **JavaFX 17.0.2**
 - **MySQL 8.0.33**
@@ -38,7 +38,7 @@ O objetivo é aplicar conceitos de **Gestão de Projetos**, simulando o controle
 
 ---
 
-## ⚙️ Como Executar
+##  Como Executar
 
 ### 1. Pré-requisitos
 - Ter o **Java 17** instalado
